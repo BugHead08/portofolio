@@ -1,5 +1,28 @@
+import { useEffect } from 'react'
 import { createRoot } from 'react-dom/client'
 import App from './App.jsx'
 import './styles.css'
+import './animations.css'
 
-createRoot(document.getElementById('root')).render(<App />)
+function Root() {
+  useEffect(() => {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible')
+          observer.unobserve(e.target)
+        }
+      })
+    }, { threshold: 0.1 })
+
+    document.querySelectorAll('section:not(.hero)').forEach((el) => {
+      el.classList.add('reveal')
+      observer.observe(el)
+    })
+    return () => observer.disconnect()
+  }, [])
+
+  return <App />
+}
+
+createRoot(document.getElementById('root')).render(<Root />)
