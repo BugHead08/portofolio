@@ -1,0 +1,42 @@
+/* Hero: items rise in one after another */
+.hero > div:first-child > * { animation: rise .7s cubic-bezier(.2,.8,.2,1) backwards; }
+.hero > div:first-child > :nth-child(2) { animation-delay: .12s; }
+.hero > div:first-child > :nth-child(3) { animation-delay: .24s; }
+.hero > div:first-child > :nth-child(4) { animation-delay: .36s; }
+.hero > div:first-child > :nth-child(5) { animation-delay: .48s; }
+
+/* Photo: opens upward, then floats */
+.arch { animation: unveil 1s ease .2s backwards, float 6s ease-in-out 1.2s infinite; }
+.stack span:first-child svg { animation: spin 9s linear infinite; }
+
+/* Sections reveal on scroll */
+.reveal { opacity: 0; translate: 0 50px; transition: opacity .7s, translate .7s; }
+.reveal.visible { opacity: 1; translate: 0 0; }
+
+/* Project cards pop in, also after filtering */
+article { animation: pop .5s ease backwards; }
+article:nth-child(2) { animation-delay: .1s; }
+article:nth-child(3) { animation-delay: .2s; }
+article:hover { box-shadow: 0 18px 36px #111a3a22; }
+.icon svg { transition: transform .4s; }
+article:hover .icon svg { transform: rotate(-10deg) scale(1.2); }
+.button, .skills li, .filters button { transition: translate .2s, background-color .2s; }
+.button:hover, .skills li:hover, .filters button:hover { translate: 0 -4px; }
+
+/* Scroll progress bar (in browsers that support it) */
+@supports (animation-timeline: scroll()) {
+  body::before { content: ''; position: fixed; inset: 0 0 auto; height: 4px; background: var(--blue);
+    transform-origin: left; animation: grow linear; animation-timeline: scroll(); z-index: 10; }
+}
+
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes unveil { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(-10% -10% -10% -10%); } }
+@keyframes float { 50% { translate: 0 -14px; } }
+@keyframes spin { to { rotate: 360deg; } }
+@keyframes pop { from { opacity: 0; scale: .9; } }
+@keyframes grow { from { transform: scaleX(0); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; translate: none; }
+}
