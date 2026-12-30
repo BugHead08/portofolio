@@ -25,7 +25,6 @@ export default function App() {
           <h1>{profile.name}</h1>
           <p className="lead">{profile.intro}</p>
           <p>{profile.motivation}</p>
-          <a className="button" href="#projects">See my projects</a>
           <div className="stack">
             {Object.entries(tech).map(([name, { Icon, color }]) => (
               <span key={name}><Icon color={color} aria-hidden="true" />{name}</span>
