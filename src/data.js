@@ -1,0 +1,25 @@
+// Edit your content here.
+export const profile = {
+  name: 'Samuel Alexander Nanlohy',
+  photo: './my-photos.jpg',
+  intro: 'I am 23 years old, with a strong interest in web development, particularly in building modern and functional web applications.',
+  motivation: 'I am a motivated person who enjoys learning new technologies, improving my programming skills, and gaining new experiences in the IT industry.',
+  // Fill these in to show the contact section, e.g. email: 'you@example.com'
+  email: '',
+  github: '',
+  linkedin: '',
+}
+
+export const experience = {
+  title: 'Banking industry',
+  text: 'Professional work experience where my responsibilities include:',
+  duties: ['Deploying APIs', 'Maintaining APIs', 'Ensuring API services run properly'],
+}
+
+export const projects = [
+  { title: 'Tic-Tac-Toe game', tech: 'React.js', text: 'A front-end game project built with React.' },
+  { title: 'E-commerce website', tech: 'Laravel', text: 'An online store built with the PHP Laravel framework.' },
+  { title: 'E-commerce web application', tech: 'Next.js', text: 'Another e-commerce application, built with Next.js.' },
+]
+
+export const skills = ['React.js', 'Next.js', 'PHP', 'Laravel', 'API deployment', 'API maintenance']
