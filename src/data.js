@@ -5,9 +5,9 @@ export const profile = {
   intro: 'I am 23 years old, with a strong interest in web development, particularly in building modern and functional web applications.',
   motivation: 'I am a motivated person who enjoys learning new technologies, improving my programming skills, and gaining new experiences in the IT industry.',
   // Fill these in to show the contact section, e.g. email: 'you@example.com'
-  email: '',
-  github: '',
-  linkedin: '',
+  email: 'samuelnanlohy08@gmail.com',
+  github: 'https://github.com/BugHead08',
+  linkedin: 'https://www.linkedin.com/in/samuelalexander08',
 }
 
 export const experience = {
