@@ -40,3 +40,37 @@ article:hover .icon svg { transform: rotate(-10deg) scale(1.2); }
   *, *::before { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; translate: none; }
 }
+
+/* Flowing colours on your name */
+.hero h1 { background-size: 200% 100%; animation: rise .7s backwards, shine 5s ease-in-out infinite alternate; }
+
+/* Soft drifting circles behind the introduction */
+.hero { position: relative; }
+.hero::before, .hero::after { content: ''; position: absolute; z-index: -1; width: 220px; height: 220px; border-radius: 50%; filter: blur(60px); opacity: .45; animation: drift 9s ease-in-out infinite alternate; }
+.hero::before { top: 10%; left: 10%; background: #8b9cff; }
+.hero::after { bottom: 10%; right: 25%; background: #ff9fb2; animation-delay: -4s; }
+
+/* Bouncing tech icons */
+.stack span { animation: bob 2.4s ease-in-out infinite; }
+.stack span:nth-child(2) { animation-delay: .3s; }
+.stack span:nth-child(3) { animation-delay: .6s; }
+
+/* Photo shadow changes colour */
+.arch { animation: unveil 1s ease .2s backwards, float 6s ease-in-out 1.2s infinite, glow 8s ease-in-out infinite alternate; }
+
+/* Heading lines, duties and skills animate on scroll */
+.reveal h2::after { width: 0; transition: width .8s .4s; }
+.reveal.visible h2::after { width: 56px; }
+.reveal.visible .work li, .reveal.visible.work li { animation: slide .6s ease .3s backwards; }
+.reveal.visible .skills li { animation: pop .5s ease backwards; }
+.skills li:nth-child(2) { animation-delay: .1s !important; }
+.skills li:nth-child(3) { animation-delay: .2s !important; }
+.skills li:nth-child(4) { animation-delay: .3s !important; }
+.skills li:nth-child(5) { animation-delay: .4s !important; }
+.skills li:nth-child(6) { animation-delay: .5s !important; }
+
+@keyframes shine { to { background-position: 100% 0; } }
+@keyframes drift { to { transform: translate(60px, -40px) scale(1.3); } }
+@keyframes bob { 50% { translate: 0 -7px; } }
+@keyframes glow { 0% { box-shadow: 18px 18px 0 #ffb547; } 50% { box-shadow: 18px 18px 0 #ff7d97; } 100% { box-shadow: 18px 18px 0 #5fd3b3; } }
+@keyframes slide { from { opacity: 0; transform: translateX(40px); } }
