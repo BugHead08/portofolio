@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import './dogs.css'
+import './dog.css'
 
 function Dog({ coat = '#fffaf0', ear = '#e8b46c', size = 160 }) {
   const [happy, setHappy] = useState(false)
