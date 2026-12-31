@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client'
 import App from './App.jsx'
 import './styles.css'
 import './animations.css'
+import './theme.css'
 
 function Root() {
   useEffect(() => {

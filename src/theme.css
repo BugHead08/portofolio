@@ -1,0 +1,32 @@
+/* Sharp black and grey layout. Remove its import in main.jsx to get the colourful design back. */
+:root { --bg:#111214; --card:#1b1d20; --ink:#ededee; --muted:#9ea1a7; --blue:#8b8f96; --tint:#fff; }
+body { background: #111214; }
+*, *::before { border-radius: 0 !important; }
+h1, h2, h3 { text-transform: uppercase; font-weight: 800; }
+.hero { grid-template-columns: 1fr 1.35fr; }
+.hero::before, .hero::after { display: none; }
+.hero h1 { background: none; color: #fff; font-size: clamp(2.2rem, 5.2vw, 4.2rem); border-bottom: 8px solid #6b6f76; padding-bottom: 1rem; }
+.arch { order: -1; background: #fff; border: 2px solid #6b6f76; }
+.arch img { mix-blend-mode: normal; }
+@keyframes glow { 0%, 100% { box-shadow: -18px 18px 0 #2c2f34; } 50% { box-shadow: -18px 18px 0 #55595f; } }
+h2 { font-size: clamp(2rem, 5vw, 3rem); }
+h2::after { background: #8b8f96; height: 8px; }
+.filters button { border: 2px solid #6b6f76; background: transparent; }
+.filters button[aria-pressed='true'] { background: #ededee; color: #111214; }
+.grid { grid-template-columns: 1fr; }
+article { display: grid; grid-template-columns: 90px 1fr auto; align-items: center; gap: .25rem 1.5rem; border: 1px solid #34373c; border-left: 10px solid #6b6f76; }
+article .icon { grid-row: span 2; }
+article h3, article p { grid-column: 2; }
+article strong { grid-column: 3; grid-row: 1 / span 2; text-transform: uppercase; }
+article .icon, article strong, .stack svg { color: #d4d5d8 !important; }
+.work { background: #ededee; color: #111214; }
+.work li { border-left: 8px solid #111214; border-bottom-color: #0003; }
+.skills li:nth-child(n) { background: transparent; border: 2px solid #6b6f76; text-transform: uppercase; }
+.button { background: #ededee; color: #111214; }
+.dog path[stroke="#1f4fbf"] { stroke: #55595f; }
+
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; }
+  .arch { order: 0; }
+  article { display: flex; align-items: flex-start; }
+}

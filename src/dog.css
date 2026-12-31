@@ -4,7 +4,7 @@
 .dog-corner { position: fixed; right: 12px; bottom: 8px; z-index: 5; animation: walk-in 1.6s ease-out; }
 .dog-corner .dog { max-width: none; }
 .tail { transform-origin: 143px 170px; animation: wag .5s ease-in-out infinite alternate; }
-.head { transform-origin: 100px 125px; animation: tilt 4s ease-in-out infinite; }
+.dog .head { transform-origin: 100px 125px; animation: tilt 4s ease-in-out infinite; }
 .ear { animation: flap 2s ease-in-out infinite; transform-box: fill-box; transform-origin: top; }
 .ear.right { animation-delay: .2s; }
 .eyes { transform-origin: 100px 68px; animation: blink 4s infinite; }
