@@ -1,7 +1,7 @@
 // Edit your content here.
 export const profile = {
   name: 'Samuel Alexander Nanlohy',
-  photo: './my-photos.jpg',
+  photo: './my-photos.jpeg',
   intro: 'I am 23 years old, with a strong interest in web development, particularly in building modern and functional web applications.',
   motivation: 'I am a motivated person who enjoys learning new technologies, improving my programming skills, and gaining new experiences in the IT industry.',
   // Fill these in to show the contact section, e.g. email: 'you@example.com'
