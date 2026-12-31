@@ -17,9 +17,9 @@ export const experience = {
 }
 
 export const projects = [
-  { title: 'Tic-Tac-Toe game', tech: 'React.js', text: 'A front-end game project built with React.' },
-  { title: 'E-commerce website', tech: 'Laravel', text: 'An online store built with the PHP Laravel framework.' },
-  { title: 'E-commerce web application', tech: 'Next.js', text: 'Another e-commerce application, built with Next.js.' },
+  { title: 'Tic-Tac-Toe game', tech: 'React.js', text: 'Front-End Developer project for my Udemy course.' },
+  { title: 'E-commerce Stationery Shop', tech: 'Laravel', text: 'Full-Stack Developer project for my e-commerce stationery shop.' },
+  { title: 'E-commerce web application', tech: 'Next.js', text: 'Full-Stack Developer project for my Udemy course.' },
 ]
 
 export const skills = ['React.js', 'Next.js', 'PHP', 'Laravel', 'API deployment', 'API maintenance']

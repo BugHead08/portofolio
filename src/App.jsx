@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { SiReact, SiLaravel, SiNextdotjs } from 'react-icons/si'
 import { profile, experience, projects, skills } from './data.js'
+import Dogs from './Dogs.jsx'
 
 const tech = {
   'React.js': { Icon: SiReact, color: '#087ea4' },
@@ -86,6 +87,7 @@ export default function App() {
       )}
 
       <footer>© {new Date().getFullYear()} {profile.name}</footer>
+      <Dogs />
     </main>
   )
 }

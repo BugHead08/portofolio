@@ -1,0 +1,22 @@
+.dog { position: relative; padding: 0; border: 0; background: none; cursor: pointer; max-width: 30%; }
+.dog svg { display: block; width: 100%; overflow: visible; }
+.dog-park { display: flex; justify-content: center; align-items: flex-end; gap: 1.5rem; padding-top: 4rem; }
+.dog-corner { position: fixed; right: 12px; bottom: 8px; z-index: 5; animation: walk-in 1.6s ease-out; }
+.dog-corner .dog { max-width: none; }
+.tail { transform-origin: 143px 170px; animation: wag .5s ease-in-out infinite alternate; }
+.head { transform-origin: 100px 125px; animation: tilt 4s ease-in-out infinite; }
+.ear { animation: flap 2s ease-in-out infinite; transform-box: fill-box; transform-origin: top; }
+.ear.right { animation-delay: .2s; }
+.eyes { transform-origin: 100px 68px; animation: blink 4s infinite; }
+.tongue { transform-origin: 100px 108px; animation: pant .7s ease-in-out infinite alternate; }
+.dog.happy { animation: jump .7s ease; }
+.bubble { position: absolute; top: -34px; left: 50%; translate: -50% 0; background: #fff; color: #111a3a; padding: .15rem .7rem; border-radius: 99px; font-weight: 700; box-shadow: 0 4px 12px #0002; }
+@keyframes wag { from { rotate: -12deg; } to { rotate: 18deg; } }
+@keyframes tilt { 0%, 60%, 100% { rotate: 0deg; } 75% { rotate: 8deg; } }
+@keyframes flap { 50% { rotate: 6deg; } }
+@keyframes blink { 0%, 92%, 100% { scale: 1 1; } 95% { scale: 1 .1; } }
+@keyframes pant { to { scale: 1 .7; } }
+@keyframes jump { 40% { translate: 0 -40px; } }
+@keyframes walk-in { from { translate: 200px 0; } }
+@media (max-width: 760px) { .dog-corner { display: none; } }
+@media (prefers-reduced-motion: reduce) { .dog, .dog * , .dog-corner { animation: none !important; } }
