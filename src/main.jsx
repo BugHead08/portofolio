@@ -26,4 +26,6 @@ function Root() {
   return <App />
 }
 
+if (window.location.hash) history.replaceState(null, '', window.location.pathname)
+  
 createRoot(document.getElementById('root')).render(<Root />)
