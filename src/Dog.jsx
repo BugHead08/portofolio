@@ -41,13 +41,8 @@ function Dog({ coat = '#fffaf0', ear = '#e8b46c', size = 160 }) {
 
 export default function Dogs() {
   return (
-    <>
-      <div className="dog-park">
-        <Dog coat="#f3c67d" ear="#c98a45" size={130} />
-        <Dog size={170} />
-        <Dog coat="#a9744f" ear="#70472d" size={130} />
-      </div>
-      <div className="dog-corner"><Dog size={90} /></div>
-    </>
+    <div className="dog-pop" aria-hidden="true">
+      <Dog size={420} />
+    </div>
   )
 }

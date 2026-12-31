@@ -20,3 +20,11 @@
 @keyframes walk-in { from { translate: 200px 0; } }
 @media (max-width: 760px) { .dog-corner { display: none; } }
 @media (prefers-reduced-motion: reduce) { .dog, .dog * , .dog-corner { animation: none !important; } }
+.dog-pop { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; pointer-events: none; visibility: hidden; animation: dog-pop 3.5s ease .8s; }
+.dog-pop .dog { max-width: 80vw; }
+@keyframes dog-pop {
+  0% { visibility: visible; opacity: 0; scale: 0; }
+  20% { visibility: visible; opacity: 1; scale: 1.15; }
+  30%, 80% { visibility: visible; opacity: 1; scale: 1; }
+  100% { visibility: visible; opacity: 0; scale: .3; }
+}

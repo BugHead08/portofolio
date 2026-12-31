@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { SiReact, SiLaravel, SiNextdotjs } from 'react-icons/si'
 import { profile, experience, projects, skills } from './data.js'
-import Dogs from './Dogs.jsx'
+import Dog from './Dog.jsx'
 
 const tech = {
   'React.js': { Icon: SiReact, color: '#087ea4' },
