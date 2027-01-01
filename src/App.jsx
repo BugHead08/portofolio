@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { SiReact, SiLaravel, SiNextdotjs } from 'react-icons/si'
+import { SiReact, SiLaravel, SiNextdotjs, SiDocker, SiSupabase, SiClaude } from 'react-icons/si'
 import { profile, experience, projects, skills } from './data.js'
 import Dogs from './Dog.jsx'
 
@@ -7,6 +7,9 @@ const tech = {
   'React.js': { Icon: SiReact, color: '#087ea4' },
   Laravel: { Icon: SiLaravel, color: '#e0291d' },
   'Next.js': { Icon: SiNextdotjs, color: '#000000' },
+  Docker: { Icon: SiDocker, color: '#2496ed' },
+  Supabase: { Icon: SiSupabase, color: '#2f9e6e' },
+  'Claude AI': { Icon: SiClaude, color: '#d97757' },
 }
 const filters = ['All', ...Object.keys(tech)]
 
