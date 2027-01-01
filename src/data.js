@@ -23,6 +23,7 @@ export const projects = [
   { title: 'PostgreSQL with Docker', tech: 'Docker', text: 'Set up a PostgreSQL database with Docker as a Full-Stack Developer.' },
   { title: 'Cloud Database with Supabase', tech: 'Supabase', text: 'Designed database relations in the cloud with Supabase as a Full-Stack Developer.' },
   { title: 'AI-Assisted Development', tech: 'Claude AI', text: 'Used Claude AI as a coding assistant to help build my projects.' },
+    { title: 'Youth Organisation Website', tech: 'Laravel', text: 'Created a youth organisation website with Laravel as a Full-Stack Developer.' },
 ]
 
 export const skills = ['React.js', 'Next.js', 'PHP', 'Laravel', 'API deployment', 'API maintenance']
